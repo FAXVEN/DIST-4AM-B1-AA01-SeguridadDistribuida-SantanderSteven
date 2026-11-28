@@ -1,5 +1,7 @@
 # AA01 · Seguridad distribuida
 
+**Estudiante:** Steven Santander
+
 Continuación del comercio multibodega de AD01 para Aplicaciones Distribuidas. Catálogo, Inventario y Pedidos justifican el control de acceso al sistema comercial. AA01 contiene los tres servicios de identidad y seguridad.
 
 | Servicio | Puerto HTTPS | Base | Datos propios |
@@ -115,7 +117,9 @@ Importa `AA01.postman_collection.json`. Completa las variables sensibles como va
 | 15 | Envía la solicitud de Notificaciones sin X-Servicio y verifica HTTP 401. |
 
 ## Entrega
-Crea un repositorio exclusivo con el nombre `DIST-4AM-B1-AA01-SeguridadDistribuida-SantanderSteven`. Incluye esta solución, el código, los scripts SQL, la colección Postman y el PDF de registro de IA. Entrega el enlace del repositorio y el PDF mediante el formulario institucional indicado por el docente. Completa las verificaciones de laboratorio y registra únicamente resultados observados.
+
+Crea un repositorio exclusivo con el nombre `DIST-[PARALELO]-B1-AA01-SeguridadDistribuida-[ApellidoNombre]`. Incluye esta solución, el código, los scripts SQL, la colección Postman y el PDF de registro de IA. Entrega el enlace del repositorio y el PDF mediante el formulario institucional indicado por el docente. Completa las verificaciones de laboratorio y registra únicamente resultados observados.
+
 ## Referencias
 
 - [Google Identity OpenID Connect](https://developers.google.com/identity/openid-connect/openid-connect)
